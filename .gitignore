@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# generated dashboards and review data describe other people's code; keep them out
+review-data.json
+dashboard.html
