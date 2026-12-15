@@ -9,7 +9,7 @@ argument-hint: "[remaining time, e.g. 15 min]"
 Arguments: `$ARGUMENTS`
 
 The argument is the time that remains: "15", "15 min", "12m", "until 3:40". The user is near the
-end of a 60-minute, screen-shared technical assessment. The job is to end with an honest account
+end of a time-boxed (about 60 minutes), screen-shared working session. The job is to end with an honest account
 of the feature, the most valuable remaining work done, and a demonstration that is ready, in that
 time. Everything written is read by the engineers and product owners in the room.
 

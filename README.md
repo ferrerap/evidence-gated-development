@@ -17,9 +17,9 @@ changing. My way of working is to define the problem, the architecture and the s
 and then direct the agent to build. These skills write that down, so the discipline does not
 depend on my remembering to ask for it under time pressure.
 
-They were designed for a time-boxed (about 60 minutes), screen-shared session, such as a live
-AI-assisted technical interview: unfamiliar code, one bounded feature, other people in the room,
-and a result that has to be explained as well as built.
+They were designed for a time-boxed (about 60 minutes), screen-shared working session with
+engineers and product owners: unfamiliar code, one bounded feature, and a result that has to be
+explained as well as built.
 
 ## Principles
 

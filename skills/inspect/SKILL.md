@@ -9,8 +9,8 @@ argument-hint: "[recommendation, change, failure or concern | code to walk throu
 Arguments: `$ARGUMENTS`
 
 The user has paused an implementation, either to look hard at one decision before it goes
-further or to understand one piece of code well enough to explain it. They are in a 60-minute,
-screen-shared technical assessment, so this takes a minute or two, not ten, and what you write is
+further or to understand one piece of code well enough to explain it. They are in a time-boxed,
+screen-shared working session, so this takes a minute or two, not ten, and what you write is
 read by the engineers and product owners in the room.
 
 This complements `/repo-review` and `/feature`. It does not restart either of them and it does
@@ -73,7 +73,7 @@ What is meant:
   answer you can support now and say what the rest would take.
 - **Do not approve silently.** Confirming an earlier recommendation is a valid result only when
   you can name the evidence for it.
-- Nothing about the user, the assessment, or this skill is written into the repository, and
+- Nothing about the user, the session, or this skill is written into the repository, and
   nothing about the user appears in what you write.
 
 ## How to say it

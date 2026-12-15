@@ -1,7 +1,7 @@
 ---
 name: feature
-description: Interview workflow that takes one feature request to working, tested, demonstrable code in an unfamiliar repository, building on an existing /repo-review and its dashboard. Five phases with an approval gate before any code changes. Runs when the user types /feature. Do not start it for an ordinary request to add a feature.
-argument-hint: <feature request, or a reference to the assignment file>
+description: Guided workflow that takes one feature request to working, tested, demonstrable code in an unfamiliar repository, building on an existing /repo-review and its dashboard. Five phases with an approval gate before any code changes. Runs when the user types /feature. Do not start it for an ordinary request to add a feature.
+argument-hint: <feature request, or a reference to the brief's file>
 ---
 
 # Feature
@@ -9,17 +9,17 @@ argument-hint: <feature request, or a reference to the assignment file>
 Arguments: `$ARGUMENTS`
 
 The arguments are the feature request: pasted text, a path to a file that contains it, or a
-reference such as "the assignment in TASK.md" or "the brief in the repo".
+reference such as "the task in TASK.md" or "the brief in the repo".
 
 ## What this is for
 
-The user is in a 60-minute collaborative, AI-assisted coding interview. They have been given an
+The user is in a time-boxed (about 60 minutes), collaborative development session. They have an
 unfamiliar repository and one feature to build. `/repo-review` gets them oriented; this skill
 carries them from the feature request to working, tested functionality and a short demonstration.
 
 They invoke it once. From then on you run the workflow: the user should not have to remember a
 prompt, a command or an engineering procedure. They make the decisions that are theirs, talk with
-the interviewers, and approve the approach. You do the navigation, setup, implementation, testing
+the engineers and product owners, and approve the approach. You do the navigation, setup, implementation, testing
 and record-keeping, and you keep them able to explain every step.
 
 ## Shared assets: reuse them, do not recreate them
@@ -86,7 +86,7 @@ Do these together, in the first batch of calls, and note the clock time while yo
    waiting for the user. Its instruction to stop after the briefing does not apply when it runs as
    the first step of this skill.
 3. **Find the brief.** Follow `/repo-review`'s "Feature intake" for text, a file path, a brief
-   inside the repository or an assignment given earlier in the conversation, and keep the brief's
+   inside the repository or a brief given earlier in the conversation, and keep the brief's
    own words. With no argument, or when the arguments are only a dashboard handoff, use the
    `feature` already recorded in the review; if there is none, ask what the feature is.
 4. **Take in what was recorded on the dashboard.** Corrections, answers and requirements recorded
@@ -425,7 +425,7 @@ Use the phase strip in place of the stage table:
 
 ## Time and scope
 
-The hour covers the review, the discussion, the implementation, the testing and the demonstration.
+The session covers the review, the discussion, the implementation, the testing and the demonstration.
 In order of priority:
 
 1. understand the requested behavior
